@@ -4,14 +4,17 @@ The demo uses a local MCP server to simulate external company systems. The app r
 the authoritative ticket or external API contract. Those live in the sibling context store:
 
 ```text
-/Users/mdzwil/code/lms-repos/codex-context-store
+~/code/lms-repos/codex-context-store
 ```
 
 The MCP server lives in:
 
 ```text
-/Users/mdzwil/code/lms-repos/codex-context-lab/mcp/fake-ticket-server
+~/code/lms-repos/codex-context-lab/mcp/fake-ticket-server
 ```
+
+If you cloned the repos somewhere else, replace `~/code/lms-repos` with your local parent
+directory.
 
 ## Tools Exposed
 
@@ -30,11 +33,11 @@ Add a server entry like this to your Codex MCP configuration:
 command = "uv"
 args = [
   "--directory",
-  "/Users/mdzwil/code/lms-repos/codex-context-lab/mcp/fake-ticket-server",
+  "~/code/lms-repos/codex-context-lab/mcp/fake-ticket-server",
   "run",
   "context-lab-mcp",
   "--context-root",
-  "/Users/mdzwil/code/lms-repos/codex-context-store"
+  "~/code/lms-repos/codex-context-store"
 ]
 ```
 
